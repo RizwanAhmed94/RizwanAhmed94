@@ -9,12 +9,6 @@ and automated workflows that solve real-world problems.
 My professional background spans animation, graphic
 design, illustration, and digital content production.
 
-I combine creative expertise with AI engineering,
-prompt engineering, and n8n automation to build
-intelligent and scalable solutions.
-
-I build AI-powered applications, intelligent agents, and automated workflows using LLMs, RAG, Python, and n8n. My professional background spans animation, graphic design, illustration, and digital content production.
-
 I combine creative expertise with AI engineering and prompt engineering to build practical, reliable, and scalable solutions. My focus is on transforming complex business and creative workflows into intelligent automated systems.
 
 **Open to AI engineering roles, creative technology opportunities, and professional collaborations.**
