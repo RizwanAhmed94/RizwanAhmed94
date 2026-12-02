@@ -15,37 +15,75 @@ intelligent and scalable solutions.
 
 ---
 
+
 ## Selected Projects
+
+<table>
+<tr>
+<td width="65" align="center">
+<img src="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" width="45" alt="AI OS">
+</td>
+<td>
 
 ### AI Operating System
 
-A multi-agent platform under development for creative
-production, intelligent automation, and publishing.
+A multi-agent platform under development for creative production, intelligent automation and publishing.
 
-**Engineering focus:** AI orchestration, multi-tenant
-architecture, and creative workflow automation.
+**Engineering focus:** AI orchestration, multi-tenant architecture and creative automation.
+
+**Stack:** Python · FastAPI · LLMs · PostgreSQL
+
+</td>
+</tr>
+
+<tr>
+<td width="65" align="center">
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="45" alt="n8n">
+</td>
+<td>
 
 ### Agentic AI & n8n Automation
 
-Self-hosted automation workflows for business processes,
-API integrations, order monitoring, and Slack alerts.
+Self-hosted automation workflows for business processes, API integrations, order monitoring and Slack alerts.
 
 **Stack:** n8n · Docker · REST APIs · Slack
 
+</td>
+</tr>
+
+<tr>
+<td width="65" align="center">
+<img src="https://api.iconify.design/lucide/landmark.svg?color=%234ade80" width="45" alt="AI Banking">
+</td>
+<td>
+
 ### AI Banking Application
 
-Exploring AI-powered financial applications and
-intelligent backend systems.
+Exploring AI-powered financial applications and intelligent backend systems.
+
+**Focus:** Artificial Intelligence · Python · Backend Development
+
+</td>
+</tr>
+
+<tr>
+<td width="65" align="center">
+<img src="https://api.iconify.design/lucide/palette.svg?color=%2360a5fa" width="45" alt="Creative AI">
+</td>
+<td>
 
 ### AI-Powered Creative Production
 
-Combining AI with professional experience in animation,
-graphic design, illustration, and visual storytelling.
+Combining professional experience in animation, graphic design, illustration and visual storytelling with artificial intelligence.
 
-**Focus:** Prompt engineering, character consistency,
-AI image generation, video generation, and automation.
+**Focus:** Prompt Engineering · AI Image Generation · AI Video Generation · Creative Automation
+
+</td>
+</tr>
+</table>
 
 ---
+
 
 ## Core Expertise
 
