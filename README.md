@@ -1,7 +1,7 @@
 
 # Hi, I'm Rizwan Ahmed
 
-### AI Engineer · LLMs, RAG, AI Agents & Creative Automation
+### AI Engineer · LLMs, RAG, AI Agents, Creative Automation & AI Content Creator
 
 I build AI-powered applications, intelligent agents,
 and automated workflows that solve real-world problems.
